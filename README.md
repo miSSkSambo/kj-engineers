@@ -1,18 +1,31 @@
+
 # ⚡ KJ Engineers
 
-\<p align="center">
-&#x20; \<img src="public/kj-engineers-logo.webp" alt="KJ Engineers Logo" width="180">
-\</p>
+<p align="center">
+  <img src="public/kj-engineers-logo.webp" alt="KJ Engineers Logo" width="180">
+</p>
 
-\<h3 align="center">Engineering Excellence. Powering the Future.\</h3>
+<h3 align="center">Engineering Excellence. Powering the Future.</h3>
 
-\<p align="center">   A modern, responsive corporate website for KJ Engineers — Electrical Engineering & Power Infrastructure Solutions. \</p>
+<p align="center">
+  A modern, responsive corporate website for KJ Engineers — Electrical Engineering & Power Infrastructure Solutions.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-2026-61DAFB?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/React-2026-61DAFB?style=for-the-badge\&logo=react\&logoColor=white)" alt="React">   \<img src="[https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript">   \<img src="[https://img.shields.io/badge/Vite-Powered-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Powered-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite">   \<img src="[https://img.shields.io/badge/Netlify-Deployable-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Netlify-Deployable-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="Netlify"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify">
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Status-Active-success?style=flat-square](https://img.shields.io/badge/Status-Active-success?style=flat-square)" alt="Project Status">   \<img src="[https://img.shields.io/badge/Responsive-Yes-blue?style=flat-square](https://img.shields.io/badge/Responsive-Yes-blue?style=flat-square)" alt="Responsive">   \<img src="[https://img.shields.io/badge/License-Private-lightgrey?style=flat-square](https://img.shields.io/badge/License-Private-lightgrey?style=flat-square)" alt="License"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" alt="Project Status">
+  <img src="https://img.shields.io/badge/Responsive-Yes-blue?style=flat-square" alt="Responsive">
+  <img src="https://img.shields.io/badge/License-Private-lightgrey?style=flat-square" alt="License">
+</p>
 
 ---
+
 
 ## 🏢 About KJ Engineers
 
