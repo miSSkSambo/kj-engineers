@@ -153,19 +153,22 @@ The original logo is maintained at `public/kj-engineers-logo.webp` and used unch
 
 ## 📈 Project Status
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Development-Active-success?style=for-the-badge](https://img.shields.io/badge/Development-Active-success?style=for-the-badge)" alt="Development active">
-&#x20; \<img src="[https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=for-the-badge&logo=netlify](https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=for-the-badge\&logo=netlify)" alt="Netlify deployment">
-\</p>
 
----
+<p align="center">
+  <img src="./public/kj-engineers-logo.webp" width="110" alt="KJ Engineers Logo">
+  <br><br>
 
-\<p align="center">
-&#x20; \<img src="public/kj-engineers-logo.webp" width="100" alt="KJ Engineers">
-&#x20; \<br>
-&#x20; \<strong>KJ ENGINEERS\</strong>
-&#x20; \<br>
-&#x20; Engineering Excellence. Powering the Future.
-&#x20; \<br>\<br>
-&#x20; © 2026 KJ Engineers. All Rights Reserved.
-\</p>
+  <strong>KJ ENGINEERS</strong>
+  <br>
+  Engineering Excellence. Powering the Future.
+  <br><br>
+
+  <!-- PROJECT STATUS BADGES -->
+  <img src="https://img.shields.io/badge/Development-Active-success?style=for-the-badge" alt="Development Active">
+  <img src="https://img.shields.io/badge/Deployment-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify Deployment">
+  <img src="https://img.shields.io/badge/Platform-Web-062B4F?style=for-the-badge" alt="Web Platform">
+  <br><br>
+
+  © 2026 KJ Engineers. All Rights Reserved.
+</p>
+
