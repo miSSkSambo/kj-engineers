@@ -46,7 +46,7 @@ This project is a professionally designed corporate website developed to showcas
 
 ## 🛠️ Technology Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,typescript,vite,html,css,js,git,github](https://skillicons.dev/icons?i=react,typescript,vite,html,css,js,git,github)" alt="Technology stack"> \</p>
+![Technology Stack](https://skillicons.dev/icons?i=react,typescript,vite,html,css,js,git,github)
 
 | Technology   | Purpose                               |
 | ------------ | ------------------------------------- |
